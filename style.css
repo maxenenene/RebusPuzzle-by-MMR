@@ -1,0 +1,106 @@
+body{
+    background-image: url(background.jpg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+h1 {
+    text-align: center;
+    color: bisque;
+    -webkit-text-stroke: 1px brown;
+}
+
+form[name="player-form"] {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 5px solid pink;
+}
+
+.instructions p{
+    background-color: rgb(255, 169, 205);
+    width: 35%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#step1, #misunderstood, #realization, #right, #wrong{
+    width: 5in;
+    height: auto;
+    border: 3px solid rgb(151, 198, 255);
+    border-radius: 20px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.puzzle-content{
+    width: 70vw;
+    max-width: 800px;
+    margin-bottom: 30px;
+    
+}
+
+.puzzle-content img{
+    width: 100%;
+    height: auto;
+    border: 5px solid rgb(255, 173, 214);
+}
+
+.input-content{
+    width: 70vw;
+    max-width: 800px;
+    display: flex;
+    gap: 15px;
+}
+
+.input-content input {
+    flex: 1;
+    padding: 20px;
+    font-size: 24px;
+    border-radius: 10px;
+}
+
+.input-content button{
+    padding: 0 40px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#credits-scene {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+}
+
+.credits-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    color: rgb(172, 219, 255);
+    -webkit-text-stroke: 0.5px rgb(226, 118, 170);
+
+}
+
+.credits-content img{
+    max-width: 300px;
+    height: auto;
+    margin: 15px 0;
+    border: 5px solid pink;
+    border-radius: 20px;
+}
+
+#comments {
+    font-size: 0.5in;
+    color: rgb(255, 229, 188);
+    background-color: rgb(167, 206, 240);
+    border-radius: 30px;
+}

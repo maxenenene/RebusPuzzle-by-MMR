@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rebus Puzzle</title>
+    <meta charset="UTF-8">
+    <meta name="author" content="My Mathematical Romance">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio autoplay loop>
+    <source src="starlight-zone .mp3" type="audio/mpeg">
+</audio>
+
+    <div class="puzzle-content">
+        <img src="Misunderstood.jpg" id="rebusPuzzle">
+    </div>
+
+    <div class="input-content">
+    <input type="text" id="userAnswer" placeholder="Enter your answer Ი𐑼">
+    <button onclick="checkAnswer()">Enter</button>
+    </div>
+
+    <div id="credits-scene" style="display: none;">
+        <div class="credits-content">
+            <h1>THAT'S THE END OF IT!</h1>
+            <h3>Thank you for playing!</h3>
+            <br><br>
+            <p>Created by: My Mathematical Romance (not to be confused with 'My Chemical Romance')</p>
+            <p>Songs:</p>
+            <p>Starlight Zone - Sonic the Hedgehog</p>
+            <p>Afternoon in konoha - Naruto</p>
+            <p>Cast: </p>
+            <P>Monica</P>
+            <p>Kendra</p>
+            <p>Adarra</p>
+            <p>Maxene</p>
+            <img src="creditsimage1.jpg">
+            <img src="creditsimage2.jpg">
+            <button onclick="location.reload()">Play Again?</button>
+        </div>
+    </div> 
+
+    <h1>remember, there's a LEADERBOARD!!</h1>
+    <table border="1" id="leaderboard">
+        <thead>
+            <tr>
+                <th>Name: </th>
+                <th>Time: </th>
+            </tr>
+        </thead>
+        <tbody>
+        </tbody>
+    </table>
+
+    <p id="comments"></p>
+    <p id="greetings"></p>
+
+    <script src="game.js"></script>
+</body>
+</html>
